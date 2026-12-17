@@ -1,0 +1,51 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Gradle & Kotlin compiler caches
+.gradle/
+.kotlin/
+**/build/
+build/
+
+# Local & signing configuration
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# ProGuard / R8 mappings
+mapping*.txt
+
+# IntelliJ / Android Studio & profiling captures
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Temporary release, diagnostic, benchmark, and export folders
+bin/
+gen/
+out/
+release/
+diagnostics/
+artifacts/
+benchmark/
+scratch/
+public-export/
+*.log
+*.tmp
+*.bak
+
+# OS metadata
+.DS_Store
+Thumbs.db

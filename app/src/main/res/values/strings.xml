@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FPS +</string>
+
+    <!-- Android 14+ specialUse foreground service declaration -->
+    <string name="overlay_fgs_subtype_desc">Displays a real-time floating FPS, frame-time, thermal, and memory telemetry HUD overlay over games.</string>
+
+    <!-- Notification channels & foreground service notifications -->
+    <string name="notification_channel_overlay_name">Performance Overlay</string>
+    <string name="notification_channel_overlay_desc">Persistent status notification shown while the floating FPS and telemetry HUD is active.</string>
+    <string name="notification_channel_session_name">Gaming Sessions</string>
+    <string name="notification_channel_session_desc">Notifications for active game optimization profiles and session summaries.</string>
+    <string name="notification_overlay_title">FPS + HUD Active</string>
+    <string name="notification_overlay_text">Monitoring live FPS, frame pacing, and device thermals</string>
+    <string name="notification_action_stop_overlay">Stop Overlay</string>
+
+    <!-- Permission rationale copy -->
+    <string name="permission_overlay_title">Display Over Other Apps</string>
+    <string name="permission_overlay_rationale">Required to render the lightweight floating FPS, frame-time, and thermal HUD on top of active games.</string>
+
+    <string name="permission_write_settings_title">Modify System Settings</string>
+    <string name="permission_write_settings_rationale">Allows FPS + to apply per-game display brightness and screen timeout presets and restore them after play.</string>
+
+    <string name="permission_dnd_title">Do Not Disturb Access</string>
+    <string name="permission_dnd_rationale">Allows FPS + to silence distracting alerts while a game optimization profile is active.</string>
+
+    <string name="permission_notifications_title">Post Notifications</string>
+    <string name="permission_notifications_rationale">Required on Android 13+ to display the foreground overlay status notification and quick stop action.</string>
+
+    <string name="permission_shizuku_title">Shizuku Elevated Telemetry</string>
+    <string name="permission_shizuku_rationale">Optional integration for deeper non-root CPU/GPU telemetry and GameManager mode control.</string>
+
+    <!-- Permission & settings actions -->
+    <string name="permission_action_open_settings">Open Settings</string>
+    <string name="permission_settings_unavailable">Unable to open system settings on this device</string>
+
+    <!-- Honest pre-launch & optimization report status copy -->
+    <string name="opt_ram_freed_measured">Measured RAM freed: %1$d MB (%2$d MB -&gt; %3$d MB free)</string>
+    <string name="opt_ram_no_additional_freed">No additional RAM freed — Android kept active processes in memory</string>
+    <string name="opt_ram_trim_skipped">Background process trim skipped by active profile</string>
+    <string name="opt_ram_summary_before_after">Available RAM: %1$d MB before -&gt; %2$d MB after</string>
+
+    <string name="opt_processes_trimmed_count">Requested background trim for %1$d eligible apps</string>
+    <string name="opt_processes_trimmed_none">No eligible background apps required trimming</string>
+
+    <string name="opt_cache_cleared_kb">Cleared %1$d KB from FPS + cache</string>
+    <string name="opt_cache_already_clean">FPS + cache already empty (0 KB cleared)</string>
+
+    <string name="storage_health_free">Storage free: %1$.1f%% (%2$s free)</string>
+    <string name="storage_low_warning" formatted="false">Low storage warning (&lt;15% free)</string>
+
+    <!-- Reversible system tweaks & restore status -->
+    <string name="opt_reversible_saved_and_restored">Original brightness and DND settings saved and restored</string>
+    <string name="opt_reversible_saved_pending">Original brightness and DND settings saved before launch</string>
+    <string name="opt_dnd_applied">Do Not Disturb enabled for this gaming session</string>
+    <string name="opt_dnd_skipped_permission">Skipped DND (policy access not granted)</string>
+    <string name="opt_dnd_skipped_profile">DND left unchanged by active profile</string>
+    <string name="opt_dnd_failed">Unable to update Do Not Disturb setting</string>
+    <string name="opt_brightness_applied">Display brightness updated for this gaming session</string>
+    <string name="opt_brightness_skipped_permission">Skipped brightness (Modify system settings not granted)</string>
+    <string name="opt_brightness_skipped_profile">Display brightness left unchanged by active profile</string>
+    <string name="opt_brightness_failed">Unable to update display brightness</string>
+    <string name="opt_keep_screen_on_active">Keep screen awake enabled while session is active</string>
+    <string name="opt_restore_completed">Original brightness and Do Not Disturb settings restored</string>
+    <string name="opt_restore_no_pending">No pending system settings needed restoration</string>
+    <string name="opt_restore_skipped_permissions">Skipped restoring settings with revoked permissions</string>
+    <string name="opt_restore_partial_error">Some settings could not be restored automatically</string>
+
+    <!-- Honest non-mutating advisory system prompts -->
+    <string name="prompt_battery_saver_title">Android Battery Saver is active</string>
+    <string name="prompt_battery_saver_message">System Battery Saver limits CPU clocks and frame pacing. FPS + does not disable it automatically—turn it off in system settings for full performance.</string>
+    <string name="prompt_battery_saver_action">Open Battery Settings</string>
+
+    <string name="prompt_background_sync_title">Auto-sync is enabled</string>
+    <string name="prompt_background_sync_message">Background account sync can wake CPU and network during gameplay. FPS + will not alter sync silently—you can pause it in Accounts settings.</string>
+    <string name="prompt_background_sync_action">Open Sync Settings</string>
+
+    <string name="prompt_low_storage_title" formatted="false">Low storage space (&lt;15% free)</string>
+    <string name="prompt_low_storage_message">Only %1$.1f%% free storage remains. Low free space can slow flash I/O and shader caching—consider freeing space before launching heavy games.</string>
+    <string name="prompt_low_storage_action">Manage Storage</string>
+
+    <!-- Super Boost periodic background cleanup copy (measured results only) -->
+    <string name="super_boost_title">Super Boost</string>
+    <string name="super_boost_deep_warning_title">Shizuku Force-Stop Notice</string>
+    <string name="super_boost_deep_warning_message">When Shizuku is granted, Super Boost uses am force-stop on eligible background third-party apps. Force-stopping an app cancels its scheduled alarms and notifications until you open it again. Add important apps to the Protected list first.</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home screen UI (honest measured copy only) -->
+    <string name="home_subtitle">Real adjustments, measured results.</string>
+    <string name="home_status_idle">IDLE</string>
+    <string name="home_status_active_session">SESSION ACTIVE</string>
+    <string name="home_cta_optimize_and_launch">Optimize and Launch</string>
+    <string name="home_cta_launching">Applying &amp; Launching…</string>
+    <string name="home_cta_end_session">End Session &amp; Restore</string>
+    <string name="home_no_game_title">No games selected</string>
+    <string name="home_no_game_body">No installed games were auto-detected. Use the Games tab to add a launchable app once unlocked.</string>
+    <string name="home_select_game_label">Target Game</string>
+    <string name="home_profile_label">Profile</string>
+
+    <string name="home_sb_description">Mainly useful on phones with low free RAM. Skips cycles when free RAM is above %1$d%%.</string>
+    <string name="home_sb_status_off">Off</string>
+    <string name="home_sb_status_waiting">On · Waiting for active game (%1$ds interval)</string>
+    <string name="home_sb_status_freed">On · Last cycle: +%1$d MB freed (%2$d stopped)</string>
+    <string name="home_sb_status_delta">On · Last cycle: %1$d MB (%2$d stopped)</string>
+    <string name="home_sb_status_skipped">On · Skipped (%1$s)</string>
+
+    <string name="home_card_ram">RAM</string>
+    <string name="home_card_thermal">Battery &amp; Thermal</string>
+    <string name="home_card_storage">Storage Health</string>
+    <string name="home_card_shizuku">Shizuku</string>
+    <string name="home_card_overlay">Performance Overlay</string>
+    <string name="home_card_display_scale">Display Scale</string>
+    <string name="home_card_last_session">Last Session</string>
+
+    <string name="home_shizuku_granted">Granted</string>
+    <string name="home_shizuku_permission_needed">Setup needed</string>
+    <string name="home_shizuku_not_running">Not running</string>
+    <string name="home_shizuku_not_installed">Not installed</string>
+    <string name="home_shizuku_open_setup">Open Setup</string>
+    <string name="home_shizuku_grant">Grant Access</string>
+
+    <string name="home_overlay_running">Overlay running</string>
+    <string name="home_overlay_stopped">Overlay stopped</string>
+    <string name="home_overlay_permission_missing">Display over other apps not granted — overlay disabled.</string>
+    <string name="home_overlay_enable_permission">Grant Overlay</string>
+    <string name="home_overlay_start">Start Overlay</string>
+    <string name="home_overlay_stop">Stop Overlay</string>
+
+    <string name="home_display_apply_08x">Apply 0.8x</string>
+    <string name="home_display_reset">Reset display</string>
+    <string name="home_display_requires_shizuku">Requires Shizuku to change display resolution.</string>
+    <string name="display_confirm_title">Keep New Display Scale?</string>
+    <string name="display_confirm_detail">Applied %1$dx%2$d @ %3$d dpi.</string>
+    <string name="display_confirm_countdown">Automatically reverting in %1$ds unless you confirm.</string>
+    <string name="display_confirm_adb">Manual ADB fallback: adb shell wm size reset &amp;&amp; adb shell wm density reset</string>
+    <string name="display_confirm_keep">Keep (%1$ds)</string>
+    <string name="display_confirm_revert">Revert Now</string>
+
+    <string name="home_last_session_empty">No completed session recorded yet. End an optimized session or finish a logged run to see metrics here.</string>
+    <string name="home_metric_avg_fps">Avg FPS</string>
+    <string name="home_metric_one_percent_low">1% Low</string>
+    <string name="home_metric_max_temp">Max Temp</string>
+    <string name="home_metric_avg_ram">Avg RAM</string>
+    <string name="home_metric_ram_freed">Pre-launch Freed</string>
+
+    <string name="ok">Done</string>
+
+    <!-- Games library & Game details -->
+    <string name="games_subtitle">Manage detected games, launch presets, and per-game overrides.</string>
+    <string name="games_search_hint">Search by game or package</string>
+    <string name="games_manage">Add / Remove Apps</string>
+    <string name="games_rescan">Rescan</string>
+    <string name="games_add_apps">Select Apps</string>
+    <string name="games_manage_dialog_title">Choose Library Apps</string>
+    <string name="games_manage_dialog_body">Toggle launchable apps you want in your FPS + library.</string>
+    <string name="games_empty_title">No games in your library</string>
+    <string name="games_empty_body">FPS + checks launchable games exposed by Android package visibility. Add any installed game below.</string>
+    <string name="games_search_empty_title">No matching games found</string>
+    <string name="games_custom_overrides">Custom overrides</string>
+    <string name="games_launch">Launch</string>
+
+    <string name="game_details_title">Game Configuration</string>
+    <string name="game_details_not_found">This game is no longer in your FPS + library.</string>
+    <string name="game_details_profile_section">Performance Profile</string>
+    <string name="game_details_overrides_section">Per-Game Overrides</string>
+    <string name="game_details_resolution_pref">Resolution scaling preference</string>
+    <string name="game_details_resolution_safety_note">When set to 0.8x (requires Shizuku), FPS + still asks for a 15-second visual confirmation dialog and auto-reverts if unconfirmed.</string>
+    <string name="game_details_super_boost_pref">Super Boost override</string>
+    <string name="game_details_overlay_pref">Live Overlay override</string>
+    <string name="game_details_brightness_pref">Brightness cap override</string>
+    <string name="game_details_reset_overrides">Clear overrides</string>
+    <string name="game_details_remove">Remove from library</string>
+    <string name="game_details_no_report">No session report recorded for this game yet.</string>
+
+    <!-- First-run Onboarding -->
+    <string name="onboarding_step_counter">Step %1$d of %2$d</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_skip_for_now">Skip for now</string>
+    <string name="onboarding_finish">Finish &amp; Open Home</string>
+    <string name="onboarding_intro_title">Honest Gaming Utilities</string>
+    <string name="onboarding_intro_body">FPS + groups real Android system tools before and during play. It does not guarantee higher FPS on every phone or replace in-game graphics settings.</string>
+    <string name="onboarding_perms_title">Optional Permissions</string>
+    <string name="onboarding_perms_body">Every permission is optional. Grant only the controls you want FPS + to use.</string>
+    <string name="onboarding_perm_granted">Granted</string>
+    <string name="onboarding_perm_not_granted">Not granted</string>
+    <string name="onboarding_shizuku_title">Advanced Mode (Shizuku)</string>
+    <string name="onboarding_shizuku_body">Optional non-root integration for real SurfaceFlinger FPS telemetry, temporary 0.8x resolution scaling, and animation scales.</string>
+    <string name="onboarding_shizuku_setup_btn">Open Shizuku Setup</string>
+    <string name="onboarding_games_title">Pick Your Games</string>
+    <string name="onboarding_games_body">Select installed apps you want to manage and launch through FPS +. You can change this anytime in Games.</string>
+
+    <!-- Settings -->
+    <string name="settings_subtitle">Configure telemetry, Super Boost thresholds, Shizuku tools, and read honest tips.</string>
+    <string name="settings_section_general">General</string>
+    <string name="settings_default_profile">Default profile preset</string>
+    <string name="settings_replay_onboarding">Replay Onboarding</string>
+    <string name="settings_app_version">App version</string>
+    <string name="settings_reset_prefs">Reset Preferences</string>
+    <string name="settings_reset_confirm_title">Reset Preferences?</string>
+    <string name="settings_reset_confirm_body">Resets thermal thresholds, overlay toggles, and Super Boost settings back to defaults. Your saved game profiles and session reports remain intact.</string>
+    <string name="settings_section_thermal">Thermal &amp; Battery</string>
+    <string name="settings_thermal_threshold">Thermal warning threshold: %1$.1f°C</string>
+    <string name="settings_auto_brightness">Auto-lower brightness when hot</string>
+    <string name="settings_auto_brightness_desc">Uses the reversible brightness snapshot system when Modify System Settings is granted.</string>
+    <string name="settings_thermal_note">Android thermal status comes from PowerManager where supported; battery temperature sensor placement varies by phone.</string>
+    <string name="settings_section_overlay">Performance Overlay</string>
+    <string name="settings_overlay_enabled">Enable overlay on game launch</string>
+    <string name="settings_overlay_compact_default">Start overlay in compact mode</string>
+    <string name="settings_overlay_reset_pos">Reset Overlay Position</string>
+    <string name="settings_overlay_metrics_label">Visible HUD Metrics</string>
+    <string name="settings_section_sb">Super Boost</string>
+    <string name="settings_sb_interval">Cleanup interval</string>
+    <string name="settings_sb_threshold">Skip cleanup when free RAM exceeds %1$d%%</string>
+    <string name="settings_sb_mode">Cleanup mode</string>
+    <string name="settings_sb_protected_apps">Manage Protected Apps (%1$d)</string>
+    <string name="settings_sb_last_stats">Last session summary</string>
+    <string name="settings_section_advanced">Advanced Mode (Shizuku)</string>
+    <string name="settings_anim_scale">System animation scales</string>
+    <string name="settings_shizuku_revert_note">Automatic 15-second display revert runs inside the Shizuku UserService so a crash cannot trap your screen in a scaled resolution.</string>
+    <string name="settings_section_tips">Practical Gaming Tips</string>
+    <string name="settings_section_limitations">What FPS + Cannot Do Without Root</string>
+
+    <!-- Reports -->
+    <string name="reports_subtitle">Recorded telemetry runs, time-series charts, and session comparisons.</string>
+    <string name="reports_filter_all">All Games</string>
+    <string name="reports_compare_btn">Compare</string>
+    <string name="reports_export_all">Export All CSV</string>
+    <string name="reports_empty_title">No session reports yet</string>
+    <string name="reports_empty_body">Run a game with the Performance Overlay active. FPS + automatically saves a session report when you stop or exit.</string>
+    <string name="session_details_title">Session Analytics</string>
+    <string name="session_export_csv">Export Session CSV</string>
+    <string name="session_delete">Delete Session</string>
+    <string name="session_compare_title">Compare Sessions</string>
+    <string name="session_compare_pick_hint">Select a second session from Reports to compare side by side.</string>
+    <string name="session_compare_warning">Conditions differ between sessions (game, profile, scale, or duration). Treat metric differences as observational only, not proof of causation.</string>
+</resources>

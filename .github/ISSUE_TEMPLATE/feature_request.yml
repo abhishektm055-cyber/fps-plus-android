@@ -1,0 +1,24 @@
+name: Feature Request
+description: Propose an improvement aligned with honest, measurable, non-root Android performance tools
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Motivation
+      description: Describe the real measurement gap or workflow problem you want to solve.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Explain how it works on non-root Android (or via optional Shizuku) and how changes remain reversible.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Limitations & Trade-offs
+      description: Note Android version limits, permissions needed, or RAM/CPU overhead.

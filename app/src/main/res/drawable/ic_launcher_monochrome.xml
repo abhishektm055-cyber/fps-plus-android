@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 13+ monochrome themed icon centered safely inside 66dp (center 54,54; R=29) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Thick metallic outer gauge bezel -->
+    <path
+        android:pathData="M54,25.5 A28.5,28.5 0 1,1 53.99,25.5 Z M54,30.0 A24.0,24.0 0 1,0 54.01,30.0 Z"
+        android:fillColor="#FF000000"
+        android:fillType="evenOdd" />
+
+    <!-- Subtle inner dial track arc (225 deg through top to -45 deg in bottom-right) -->
+    <path
+        android:pathData="M39.9,68.1 A20,20 0 1,1 68.1,68.1"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent" />
+
+    <!-- Major scale ticks (0, 20, 40, 60, 80, 100, 120, 144) -->
+    <path
+        android:pathData="
+            M37.0,71.0 L40.5,67.5
+            M30.0,55.5 L35.0,55.2
+            M34.0,40.0 L38.2,42.5
+            M46.5,31.2 L48.0,35.8
+            M61.5,31.2 L60.0,35.8
+            M74.0,40.0 L69.8,42.5
+            M78.0,55.5 L73.0,55.2
+            M71.0,71.0 L67.5,67.5"
+        android:strokeWidth="2.2"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round" />
+
+    <!-- Performance needle + tail pointing toward high-FPS lower-right zone -->
+    <path
+        android:pathData="M48.5,49.8 L70.2,66.4"
+        android:strokeWidth="3.0"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round" />
+
+    <!-- Central mechanical pivot cap -->
+    <path
+        android:pathData="M54,49.5 A4.5,4.5 0 1,1 53.99,49.5 Z"
+        android:fillColor="#FF000000" />
+</vector>
