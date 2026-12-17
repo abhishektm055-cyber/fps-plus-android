@@ -36,7 +36,7 @@ captures/
 bin/
 gen/
 out/
-release/
+/release/
 diagnostics/
 artifacts/
 benchmark/
