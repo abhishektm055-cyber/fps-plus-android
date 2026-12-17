@@ -41,11 +41,12 @@ jobs:
         uses: github/codeql-action/init@v3
         with:
           languages: java-kotlin
+          build-mode: manual
 
       - name: Build for CodeQL
         run: |
           chmod +x ./gradlew
-          ./gradlew --no-daemon compileDebugKotlin compileDebugJavaWithJavac
+          ./gradlew --no-daemon --no-build-cache --rerun-tasks compileDebugKotlin compileDebugJavaWithJavac
 
       - name: Perform CodeQL Analysis
         uses: github/codeql-action/analyze@v3
